@@ -1,0 +1,22 @@
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn==1.7.2  # must match Databricks training version (models/best_model.joblib)
+matplotlib
+seaborn
+plotly
+xgboost
+lightgbm
+catboost
+optuna
+shap
+mlflow
+joblib
+fastapi
+uvicorn
+streamlit
+pydantic
+requests
+pytest
+jupyter

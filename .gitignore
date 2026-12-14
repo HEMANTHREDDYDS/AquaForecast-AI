@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Tooling caches
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Local-only outputs
+local_baseline/
+mlruns/
+logs/*
+!logs/.gitkeep
+
+# Databricks CLI / editor state
+.databricks/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
