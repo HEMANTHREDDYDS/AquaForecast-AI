@@ -7,6 +7,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7.2-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-REST_API-009688?style=flat&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An end-to-end machine learning project that forecasts **next-day water demand (m³)** from five years of hourly consumption and weather data. Data engineering, model training, explainability, registration and monitoring run on **Databricks** (Unity Catalog, Delta Lake, MLflow). The champion model is served locally through a **FastAPI** REST API and explored in an interactive **Streamlit** dashboard.
 
@@ -30,6 +31,7 @@ An end-to-end machine learning project that forecasts **next-day water demand (m
 - [Project Structure](#project-structure)
 - [How to Run](#how-to-run)
 - [Limitations](#limitations)
+- [License](#license)
 - [Author](#author)
 
 ---
@@ -314,6 +316,10 @@ databricks fs cp -r dbfs:/Volumes/aquaforecast/ml/artifacts ./artifacts
 - **Weather inputs are lagged:** the model uses the previous day's weather rather than a weather forecast. Editing them in the dashboard is a sensitivity test, not a validated scenario.
 - **Rolling features in the forecast row:** the current `forecast_input.csv` leaves the six rolling statistics empty, so the pipeline fills them with training medians. Fixing this in `09_demand_forecasting` would make the live forecast more accurate.
 - **Single horizon:** only one-day-ahead forecasts. Multi-day forecasting would need a recursive or direct multi-output approach.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
